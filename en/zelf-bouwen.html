@@ -79,5 +79,6 @@ bash /tmp/ai-challenge-bootstrap.sh</pre><p class="muted"><a href="../setup/boot
   document.querySelectorAll('pre').forEach(function(pre){if(pre.parentElement&&pre.parentElement.classList.contains('copy-code'))return;const wrap=document.createElement('div');wrap.className='copy-code';pre.parentNode.insertBefore(wrap,pre);wrap.appendChild(pre);const btn=document.createElement('button');btn.type='button';btn.className='copy-btn';btn.textContent='Copy';btn.addEventListener('click',async function(){const text=pre.innerText.trim();try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);}else{fallbackCopy(text);}btn.textContent='Copied';}catch(e){fallbackCopy(text);btn.textContent='Copied';}setTimeout(function(){btn.textContent='Copy';},1600);});wrap.appendChild(btn);});
 })();
 </script>
+<section style="max-width:900px;margin:24px auto;padding:16px"><p>The Challenge Orchestrator is public. No GitHub invitation is needed to read or clone it.</p><p><a href="https://github.com/gert66/AI-Orchestrator-Challenge">AI-Orchestrator-Challenge ↗</a></p></section>
 </body>
 </html>

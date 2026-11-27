@@ -38,6 +38,8 @@ Build a safe, reusable AI software workspace with:
 
 ## Canonical source
 
+The public starter is https://github.com/gert66/AI-Orchestrator-Challenge. No invitation is needed. Use your own GitHub account only for your own challenge fork and writes; never request access to the private production starter.
+
 Read `~/AI_CHALLENGE_MANIFEST.json`.
 
 The manifest is authoritative for:
@@ -80,7 +82,7 @@ After Remote Desktop Commander is proven with a real command, ChatGPT may:
 - configure Git;
 - install GitHub CLI;
 - initiate GitHub authentication;
-- clone the canonical Orchestrator Starter after GitHub access is authorized;
+- clone the public canonical AI Orchestrator Challenge (no invitation or authentication needed to read);
 - verify the canonical ref;
 - install Claude Code and Codex;
 - initiate their interactive login flows;

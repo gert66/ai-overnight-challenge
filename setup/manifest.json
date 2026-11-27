@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "bootstrap_version": "1.0.0",
-  "context_version": "1.0.0",
+  "bootstrap_version": "1.0.1",
+  "context_version": "1.0.1",
   "desktop_commander": {
     "package": "@wonderwhy-er/desktop-commander@0.2.51",
     "remote_mcp_url": "https://mcp.desktopcommander.app/mcp",
     "minimum_node_major": 18
   },
   "orchestrator": {
-    "repository": "gert66/AI-Orchestrator-Starter",
-    "canonical_ref": "work/happy-path-v4",
+    "repository": "gert66/AI-Orchestrator-Challenge",
+    "canonical_ref": "main",
     "default_profile": "claude",
     "install_path": "/opt/ai-orchestrator",
-    "canonical_commit": "b359a860bedc6e4ffbe8c0c2cbf554e5d6ac8a0b"
+    "canonical_commit": "3720e4de6075ab1f348a05ad4ff82426ede12f0d"
   },
   "supported_ubuntu": [
     "22.04",
